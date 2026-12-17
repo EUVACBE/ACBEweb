@@ -103,6 +103,9 @@
     .people li:last-child { border-bottom: 1px solid var(--line); }
     .people strong { display: block; font-family: var(--serif); font-size: 1.15rem; }
     .people span { display: block; color: var(--muted); }
+    .subhead { margin: 2.5rem 0 1rem; }
+    .people.columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); column-gap: 2rem; border-bottom: 1px solid var(--line); }
+    .people.columns li:last-child { border-bottom: 0; }
 
     /* Join band */
     .join { background: var(--brand); color: var(--brand-ink); text-align: center; }
@@ -221,11 +224,17 @@
       <div class="wrap two-col">
         <h2>Leadership</h2>
         <!-- EDIT: organizers and roles, or delete this whole section and its nav link -->
-        <ul class="people">
-          <li><div><strong>Madelyn Houser, PhD</strong><span>Chair</span><span>Nell Hodgson Woodruff School of Nursing</span><span>Emory University</span></div></li>
-          <li><div><strong>Christina Mehta, PhD, MSPH</strong><span>Founding Chair</span><span>Emory University School of Medicine</span></div></li>
-          <li><div><strong>Adrianna Westbrook, MPH</strong><span>Former Chair</span><span>Emory University School of Medicine</span></div></li>
-        </ul>
+        <div>
+          <ul class="people">
+            <li><div><strong>Madelyn Houser, PhD</strong><span>Chair</span><span>Nell Hodgson Woodruff School of Nursing</span><span>Emory University</span></div></li>
+          </ul>
+
+          <h3 class="subhead">Former Chairs</h3>
+          <ul class="people columns">
+            <li><div><strong>Christina Mehta, PhD, MSPH</strong><span>Founding Chair</span><span>Emory University School of Medicine</span></div></li>
+            <li><div><strong>Adrianna Westbrook, MPH</strong><span>Emory University School of Medicine</span></div></li>
+          </ul>
+        </div>
       </div>
     </section>
 
